@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TIGER CUBS TAEKWONDO</title>
+<link rel="stylesheet" href="realcss.css">
+  
+</head>
+
+<body>
+
+  <!-- NAV with logo + dropdown menu -->
+  <nav>
+    <div class="logo-row">
+      <img src="reallogo.png" alt="Tiger Cubs Logo" />
+      <div class="logo-title">TIGER <span>CUBS</span> TAEKWONDO <span>ACADEMY</span></div>
+    </div>
+
+    <div style="display:flex;align-items:center;gap:14px">
+      <div class="dropdown">
+        <button id="i"><img src="menu.png" alt="stylesheet"></button>
+        <div class="content">
+          <a href="newgpt.html">HOME</a>
+          <a href="aboutus.html">ABOUT US</a>
+          <a href="https://www.amazon.com/s?k=taekwondo+uniform">MERCH</a>
+          <a href="students.html">STUDENTS</a>
+          <a href="#">ACHIEVEMENTS</a>
+          <a href="#">EVENTS</a>
+          <a href="#">CONTACT US</a>
+        </div>
+      </div>
+      
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Hero">
+    <div class="hero-badge">
+      <img src="reallogo.png" alt="logo badge" />
+    </div>
+
+    <div class="hero-inner">
+      <h1>UNLEASH YOUR <span>POWER</span></h1>
+      <p>Train with Discipline • Fight with Confidence • Become Strong</p>
+      
+       <button class="cta" onclick="scrollToForm()">JOIN TIGER CUBS</button>
+<br>
+
+
+      </div>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- Info -->
+    <div id="q">TIGER CUBS TAEKWONDO ACADEMY<br><span style="font-weight:500;font-size:20px;color:rgba(255,255,255,0.9)">'Where Practice Meets Passion'</span></div>
+
+    <div id="w">We're open Monday - Saturday, 5:30 a.m - 7:30 a.m IST and 5:30 p.m - 7:30 p.m. Special classes & activities on Sundays. Hurry — join us now!</div>
+
+    <!-- VIDEOS /
+    keep your two original iframes -->
+    <section id="o">
+      <fieldset>
+        <legend>Daily Content is Posted Here!!</legend>
+
+        <div class="videos">
+          <iframe id="lol0" src="https://www.youtube.com/embed/x9eWBd3Hh3g" title="YouTube video" allowfullscreen></iframe>
+          <iframe id="lol10" src="https://www.youtube.com/embed/gWzwFWr7A7c" title="YouTube video" allowfullscreen></iframe>
+        </div>
+      </fieldset>
+
+      <div id="newslide">
+        <p style="font-size:20px;color:var(--white);font-weight:700">CONTACT US: 966635514</p>
+        <div class="socials">
+          <img src="facebook.png" alt="fb" />
+          <a href="https://www.instagram.com/tiger_cubs_taekwondo/"><img src="insta.png" alt="ig" /></a>
+          <img src="linkedin.png" alt="linkedin" />
+          <img src="telegram.png" alt="tg" />
+        </div>
+
+        <p style="color:var(--white);font-size:18px;font-weight:700; text-align:center; margin-top:10px;">
+          Address: Satyanarayana Colony, Above KFC, Rampally X Roads, Secunderabad, Telangana 501301
+        </p>
+
+        <h3 style="color:var(--white);margin-top:18px;">G. SHIVA KUMAR — FOUNDER</h3>
+
+        <img id="masterlogo" src="masterlogo.png" alt="Master" />
+
+        <div class="master-info" style="margin-top:12px">
+          BLACK BELT DAN III • CERTIFIED SELF DEFENSE TRAINER • 3rd CLASS INTERNATIONAL MASTER @kukkiwon_kr • INTERNATIONAL PLAYER • INTERNATIONAL REFEREE • GENERAL SECRETARY MEDCHAL MALKAJGIRI DISTRICT
+        </div>
+      </div>
+    </section>
+
+    <!-- REGISTER -->
+    <section id="achieve" aria-labelledby="register-heading">
+      <p class="title">REGISTER RIGHT NOW FOR YOUR UPCOMING ACCOMPLISHMENTS !!</p>
+
+      <form id="registerForm" aria-label="Register Form">
+        <input type="text" id="name" placeholder="Full name" required />
+        <input type="date" id="age" placeholder="Date of birth or age" required />
+        <input type="tel" id="phone" placeholder="Phone number" required />
+        <input type="email" id="email" placeholder="Email address" required />
+        <button type="submit">REGISTER</button>
+      </form>
+
+      <div id="studentList" aria-live="polite"></div>
+    </section>
+
+    <footer>
+      © 2025 Tiger Cubs Taekwondo — All Rights Reserved
+    </footer>
+  </main>
+
+  <!-- ========== SCRIPTS: store multiple students, console log, display list ========== -->
+ 
+<script src="realjs.js"></script>
+
+
+</body>
+</html>

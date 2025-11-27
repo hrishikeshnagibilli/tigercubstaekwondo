@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENTS</title>
+    <style>
+        body {
+            background-color: black;
+            text-align: center;
+            padding-top: 50px;
+            color: white;
+            font-family: Arial;
+        }
+
+        #btn {
+            padding: 15px 30px;
+            background-color: chartreuse;
+            border: none;
+            border-radius: 10px;
+            font-size: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        #btn:hover {
+            background-color: lime;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Details</h1>
+
+    <button id="btn" onclick="getRoll()">Enter Roll Number</button>
+
+    <script>
+        function getRoll() {
+            let roll = prompt("Enter Your Roll Number:");
+
+            if (!roll) {
+                alert("Please enter a roll number!");
+                return;
+            }
+
+            // Convert to number (optional)
+            roll = roll.trim();//for removing extra spaces
+
+            // Example: roll1.html, roll2.html, roll3.html
+            let page = `roll${roll}.html`;
+
+            // Redirect
+            location.href = page;
+        }
+    </script>
+
+</body>
+</html>
